@@ -1,12 +1,11 @@
 # Gestionnaire de tickets UQAC — Laboratoire 2 (6GEI311)
 
 Cours : 6GEI311 — Architecture des logiciels, UQAC, automne 2026
-Équipe : Djan Ibrahim Doumbia: DOUD23110200 , Ouedraogo Fayçal Franck wend lassida:OUEF30050300
+Équipe : Ibrahim Doumbia et Ouedraogo Fayçal Franck Wend Lassida
 
 
 Ce dépôt contient un outil de gestion de tickets en ligne de commande, écrit en Python. La partie 1 implémente le diagramme de classes fourni par l'énoncé. La partie 2 implémente notre diagramme amélioré, qui permet de décrire un ticket avec du texte, des images ou des vidéos.
 
-Le rapport détaillé (critique du diagramme initial, justification des changements, leçons apprises) se trouve dans `Rapport_Lab2_6GEI311.docx`.
 
 # Table des matières
 
@@ -21,7 +20,6 @@ Le rapport détaillé (critique du diagramme initial, justification des changeme
 ```
 .
 ├── README.md
-├── Rapport_Lab2_6GEI311.docx
 ├── docs/
 │   ├── diagramme_partie1.png    # diagramme fourni par l'énoncé
 │   └── diagramme_partie2.png    # notre diagramme amélioré
@@ -147,7 +145,6 @@ Principaux changements par rapport au diagramme initial :
 - L'attribut `description: String` est remplacé par une composition `Ticket ◆— PieceJointe`, avec une classe abstraite et trois sous-classes.
 - `Ticket` reçoit la table statique `TRANSITIONS` et la méthode `ajouterContenu()`.
 
-La justification de chaque changement se trouve dans la Section II du rapport.
 
 ## Démonstration
 
